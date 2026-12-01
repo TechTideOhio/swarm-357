@@ -155,7 +155,7 @@ version = "1.5"
 optional = true
 
 [dependencies.calamine]
-version = "0.37"
+version = "0.38"
 
 [dependencies.candle-core]
 version = "0.9"
