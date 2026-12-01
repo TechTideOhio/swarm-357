@@ -10,6 +10,7 @@ VENDOR = ROOT / "packages/memvid-swarm-bridge/vendor"
 CHANGES = {
     "memvid-core": {
         '[dependencies.calamine]\nversion = "0.22"': '[dependencies.calamine]\nversion = "0.38"',
+        '[dependencies.ed25519-dalek]\nversion = "2.2.0"': '[dependencies.ed25519-dalek]\nversion = "3.0.0"',
         '[dependencies.quick-xml]\nversion = "0.31"': '[dependencies.quick-xml]\nversion = "0.42"',
         '[dependencies.zip]\nversion = "7.1"': '[dependencies.zip]\nversion = "9.0.5"',
         '[dependencies.lopdf]\nversion = "0.39"': '[dependencies.lopdf]\nversion = "0.42"',
